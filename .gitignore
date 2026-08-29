@@ -1,0 +1,13 @@
+# Local activity records and runtime state
+data/
+
+# Historical local builds
+backup/
+
+dist/*.new.exe
+dist/*.pdb
+dist/dashboard-preview.png
+dist/dashboard-v2-preview.png
+dist/embedded-icon-readback.png
+*.user
+tools/bin/
